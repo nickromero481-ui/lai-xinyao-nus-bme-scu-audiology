@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>赖欣瑶 | 新加坡国立大学生物医学工程硕士 · 四川大学华西听力与言语康复本科 · 个人作品集</title>
+<meta name="description" content="赖欣瑶（Lai Xinyao）个人作品集 — 新加坡国立大学（NUS）生物医学工程硕士在读，四川大学华西临床医学院听力与言语康复本科。简历、作品集、获奖经历与科研项目佐证。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0d1b2a;
+  --ink-2:#152338;
+  --ink-3:#1d2f49;
+  --gold:#c9a961;
+  --gold-2:#e3c983;
+  --gold-3:#f0dcae;
+  --teal:#5fb8a8;
+  --paper:#f7f5f0;
+  --paper-2:#efece4;
+  --white:#ffffff;
+  --muted:#8a97a8;
+  --muted-2:#5a6a7d;
+  --line:rgba(255,255,255,.10);
+  --shadow:0 20px 60px rgba(0,0,0,.28);
+  --maxw:1180px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:"Inter","Noto Serif SC",-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+  background:var(--ink);color:var(--white);
+  -webkit-font-smoothing:antialiased;line-height:1.7;overflow-x:hidden;
+}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+::selection{background:var(--gold);color:var(--ink)}
+.serif{font-family:"Noto Serif SC",serif}
+
+/* ============ NAV ============ */
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:100;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:18px clamp(20px,5vw,64px);
+  transition:background .4s,padding .4s,box-shadow .4s;
+}
+nav.scrolled{background:rgba(13,27,42,.88);backdrop-filter:blur(18px);padding:12px clamp(20px,5vw,64px);box-shadow:0 8px 30px rgba(0,0,0,.25)}
+.brand{display:flex;align-items:center;gap:12px;font-family:"Noto Serif SC",serif;font-weight:600;font-size:1.15rem;letter-spacing:.5px}
+.brand .mono{
+  width:38px;height:38px;border:1.5px solid var(--gold);border-radius:50%;
+  display:grid;place-items:center;color:var(--gold);font-family:"Inter",sans-serif;font-weight:600;font-size:.95rem;
+}
+.nav-links{display:flex;gap:34px;align-items:center}
+.nav-links a{font-size:.88rem;color:#cfd8e3;position:relative;transition:color .3s}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:-6px;height:1.5px;width:0;background:var(--gold);transition:width .3s}
+.nav-links a:hover{color:var(--gold-2)}
+.nav-links a:hover::after{width:100%}
+.nav-cta{padding:9px 20px;border:1px solid var(--gold);border-radius:30px;color:var(--gold-2)!important;font-size:.85rem;transition:.3s}
+.nav-cta:hover{background:var(--gold);color:var(--ink)!important}
+.menu-btn{display:none;background:none;border:none;color:var(--white);font-size:1.6rem;cursor:pointer}
+
+/* ============ HERO ============ */
+.hero{
+  min-height:100vh;position:relative;display:flex;align-items:center;
+  padding:120px clamp(20px,5vw,64px) 80px;overflow:hidden;
+  background:
+    radial-gradient(1000px 600px at 80% 10%,rgba(201,169,97,.14),transparent 60%),
+    radial-gradient(800px 600px at 10% 90%,rgba(95,184,168,.10),transparent 60%),
+    linear-gradient(160deg,#0d1b2a 0%,#10243a 55%,#0d1b2a 100%);
+}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background-image:radial-gradient(rgba(255,255,255,.045) 1px,transparent 1px);
+  background-size:34px 34px;mask-image:linear-gradient(to bottom,rgba(0,0,0,.6),transparent 80%);
+}
+.hero-inner{max-width:var(--maxw);margin:0 auto;width:100%;display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center;position:relative;z-index:2}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.78rem;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold);margin-bottom:22px}
+.eyebrow::before{content:"";width:34px;height:1px;background:var(--gold)}
+.hero h1{font-family:"Noto Serif SC",serif;font-size:clamp(3rem,7vw,5.6rem);font-weight:600;line-height:1.08;letter-spacing:2px}
+.hero h1 .en{display:block;font-family:"Inter",sans-serif;font-size:clamp(1rem,2.2vw,1.5rem);font-weight:300;letter-spacing:5px;color:var(--muted);margin-top:12px;text-transform:uppercase}
+.hero .role{font-size:clamp(1rem,2vw,1.25rem);color:var(--gold-2);margin:24px 0 18px;font-weight:500}
+.hero .role .sep{color:var(--muted);margin:0 10px}
+.hero .intro{color:#c2cddb;font-size:.98rem;max-width:560px;line-height:1.9}
+.hero .intro b{color:var(--white);font-weight:600}
+.hero-actions{display:flex;gap:16px;margin-top:36px;flex-wrap:wrap}
+.btn{padding:14px 30px;border-radius:40px;font-size:.9rem;font-weight:500;transition:.3s;display:inline-flex;align-items:center;gap:9px;cursor:pointer}
+.btn-primary{background:var(--gold);color:var(--ink);border:1px solid var(--gold)}
+.btn-primary:hover{background:var(--gold-2);transform:translateY(-2px);box-shadow:0 10px 30px rgba(201,169,97,.3)}
+.btn-ghost{border:1px solid rgba(255,255,255,.35);color:var(--white)}
+.btn-ghost:hover{border-color:var(--gold);color:var(--gold-2);transform:translateY(-2px)}
+.stats{display:flex;gap:clamp(24px,4vw,52px);margin-top:52px}
+.stat .num{font-family:"Inter",sans-serif;font-size:2.4rem;font-weight:600;color:var(--white);line-height:1}
+.stat .num em{font-style:normal;color:var(--gold)}
+.stat .lbl{font-size:.78rem;color:var(--muted);margin-top:8px;letter-spacing:1px}
+
+/* portrait */
+.portrait-wrap{position:relative;display:flex;justify-content:center;align-items:center}
+.portrait-ring{position:relative;width:min(400px,42vw);aspect-ratio:1;}
+.portrait-ring::before,.portrait-ring::after{content:"";position:absolute;border-radius:50%;border:1px solid rgba(201,169,97,.35)}
+.portrait-ring::before{inset:-18px}
+.portrait-ring::after{inset:-40px;border-style:dashed;border-color:rgba(201,169,97,.18);animation:spin 40s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.portrait{
+  width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:center 22%;
+  border:6px solid rgba(255,255,255,.08);box-shadow:0 30px 80px rgba(0,0,0,.5);position:relative;z-index:2;
+}
+.float-badge{
+  position:absolute;background:rgba(13,27,42,.9);border:1px solid rgba(201,169,97,.35);
+  backdrop-filter:blur(10px);padding:12px 18px;border-radius:14px;font-size:.8rem;color:var(--gold-2);
+  box-shadow:var(--shadow);z-index:3;display:flex;align-items:center;gap:9px;
+}
+.float-badge .dot{width:8px;height:8px;border-radius:50%;background:var(--teal);box-shadow:0 0 12px var(--teal)}
+.float-badge.b1{top:8%;right:-4%;animation:float 5s ease-in-out infinite}
+.float-badge.b2{bottom:12%;left:-6%;animation:float 6s ease-in-out infinite 1s}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+
+.scroll-hint{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);z-index:3;display:flex;flex-direction:column;align-items:center;gap:8px;color:var(--muted);font-size:.7rem;letter-spacing:2px}
+.scroll-hint .mouse{width:22px;height:34px;border:1.5px solid var(--muted);border-radius:12px;position:relative}
+.scroll-hint .mouse::after{content:"";position:absolute;top:6px;left:50%;transform:translateX(-50%);width:3px;height:7px;background:var(--gold);border-radius:2px;animation:scrolldot 1.8s infinite}
+@keyframes scrolldot{0%{opacity:0;top:6px}40%{opacity:1}100%{opacity:0;top:18px}}
+
+/* ============ SECTIONS ============ */
+section{padding:clamp(80px,10vw,130px) clamp(20px,5vw,64px);position:relative}
+.container{max-width:var(--maxw);margin:0 auto}
+.sec-head{margin-bottom:56px}
+.sec-tag{display:inline-block;font-size:.75rem;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-bottom:14px;font-weight:600}
+.sec-title{font-family:"Noto Serif SC",serif;font-size:clamp(2rem,4.5vw,3.2rem);font-weight:600;line-height:1.2}
+.sec-title .light{color:var(--gold)}
+.sec-sub{color:var(--muted-2);font-size:.98rem;margin-top:14px;max-width:640px;line-height:1.8}
+.sec-line{width:60px;height:2px;background:linear-gradient(90deg,var(--gold),transparent);margin-top:22px}
+
+/* light section */
+.light{background:var(--paper);color:var(--ink)}
+.light .sec-sub{color:#6c7787}
+.light .sec-title{color:var(--ink)}
+
+/* ============ RESUME ============ */
+.timeline{position:relative;padding-left:34px;margin-top:10px}
+.timeline::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:1px;background:linear-gradient(var(--gold),rgba(201,169,97,.15))}
+.tl-item{position:relative;padding-bottom:36px}
+.tl-item:last-child{padding-bottom:0}
+.tl-item::before{content:"";position:absolute;left:-30px;top:6px;width:11px;height:11px;border-radius:50%;background:var(--paper);border:2.5px solid var(--gold);box-shadow:0 0 0 4px var(--paper)}
+.tl-date{font-size:.78rem;color:var(--gold);letter-spacing:1.5px;font-weight:600}
+.tl-title{font-family:"Noto Serif SC",serif;font-size:1.25rem;font-weight:600;margin:6px 0 4px;color:var(--ink)}
+.tl-org{font-size:.92rem;color:#4a5a6d;margin-bottom:10px}
+.tl-desc{font-size:.9rem;color:#637083;line-height:1.8}
+.tl-desc b{color:var(--ink)}
+
+.resume-grid{display:grid;grid-template-columns:1.3fr .9fr;gap:56px}
+.skill-box{background:var(--white);border:1px solid #e6e2d9;border-radius:20px;padding:30px;box-shadow:0 10px 40px rgba(13,27,42,.05)}
+.skill-box h3{font-family:"Noto Serif SC",serif;font-size:1.2rem;margin-bottom:20px;color:var(--ink);display:flex;align-items:center;gap:10px}
+.skill-box h3::before{content:"";width:4px;height:18px;background:var(--gold);border-radius:2px}
+.skill-tags{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:24px}
+.skill-tags span{background:var(--paper-2);border:1px solid #e2ddd1;color:#4a5a6d;font-size:.8rem;padding:7px 14px;border-radius:20px}
+.skill-tags span.hl{background:var(--ink);color:var(--gold-2);border-color:var(--ink)}
+.info-row{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px dashed #e2ddd1;font-size:.88rem}
+.info-row:last-child{border:none}
+.info-row .k{color:#8a97a8}
+.info-row .v{color:var(--ink);font-weight:500;text-align:right}
+.download-card{margin-top:20px;background:linear-gradient(135deg,var(--ink),var(--ink-3));border-radius:18px;padding:24px;color:var(--white)}
+.download-card p{font-size:.85rem;color:#b8c4d4;margin-bottom:16px}
+.dl-btns{display:flex;gap:10px;flex-wrap:wrap}
+.dl-btn{flex:1;min-width:130px;background:rgba(255,255,255,.06);border:1px solid rgba(201,169,97,.4);border-radius:12px;padding:12px;text-align:center;font-size:.82rem;color:var(--gold-2);transition:.3s}
+.dl-btn:hover{background:var(--gold);color:var(--ink)}
+
+/* ============ FILTER / GALLERY ============ */
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:38px}
+.filter-btn{background:transparent;border:1px solid var(--line);color:#b9c4d2;padding:9px 20px;border-radius:30px;font-size:.85rem;cursor:pointer;transition:.3s}
+.filter-btn:hover{border-color:var(--gold)}
+.filter-btn.active{background:var(--gold);color:var(--ink);border-color:var(--gold);font-weight:600}
+
+.portfolio-grid,.award-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.p-card{
+  background:var(--ink-2);border:1px solid var(--line);border-radius:18px;overflow:hidden;
+  cursor:pointer;transition:.4s;position:relative;
+}
+.p-card:hover{transform:translateY(-8px);border-color:rgba(201,169,97,.5);box-shadow:var(--shadow)}
+.p-thumb{height:210px;overflow:hidden;position:relative;background:#0a1420}
+.p-thumb img{width:100%;height:100%;object-fit:cover;object-position:top center;transition:transform .6s}
+.p-card:hover .p-thumb img{transform:scale(1.06)}
+.p-thumb::after{content:"↗";position:absolute;top:14px;right:14px;width:34px;height:34px;border-radius:50%;background:rgba(13,27,42,.8);border:1px solid var(--gold);color:var(--gold);display:grid;place-items:center;font-size:1rem;opacity:0;transition:.3s}
+.p-card:hover .p-thumb::after{opacity:1}
+.p-body{padding:22px}
+.p-cat{font-size:.72rem;color:var(--gold);letter-spacing:1.5px;text-transform:uppercase;font-weight:600}
+.p-title{font-family:"Noto Serif SC",serif;font-size:1.12rem;font-weight:600;margin:8px 0;color:var(--white)}
+.p-desc{font-size:.84rem;color:var(--muted);line-height:1.7}
+.p-meta{font-size:.75rem;color:var(--muted-2);margin-top:12px;display:flex;align-items:center;gap:6px}
+.p-meta .dot{width:4px;height:4px;border-radius:50%;background:var(--gold)}
+
+/* award light cards */
+.award-grid .p-card{background:var(--white);border-color:#e6e2d9}
+.award-grid .p-card:hover{border-color:var(--gold);box-shadow:0 18px 45px rgba(13,27,42,.12)}
+.award-grid .p-thumb{background:#ece9e1;height:200px}
+.award-grid .p-thumb img{object-fit:contain;padding:10px}
+.award-grid .p-title{color:var(--ink)}
+.award-grid .p-desc{color:#6c7787}
+.award-grid .p-meta{color:#97a1af}
+.evidence-badge{display:inline-flex;align-items:center;gap:5px;font-size:.7rem;color:var(--gold);border:1px solid rgba(201,169,97,.5);padding:3px 10px;border-radius:20px;margin-top:12px}
+/* source / 阅读原文 link button */
+.src-btn{display:inline-flex;align-items:center;gap:6px;margin-top:14px;padding:8px 15px;border:1px solid rgba(201,169,97,.55);border-radius:8px;color:var(--gold-2);font-size:.78rem;letter-spacing:.3px;text-decoration:none;transition:.3s;position:relative;z-index:3}
+.src-btn:hover{background:var(--gold);color:var(--ink);border-color:var(--gold);transform:translateY(-2px)}
+.src-btn .arw{font-family:"Inter",sans-serif}
+.p-card.src-only{cursor:pointer}
+.p-card.src-only .p-thumb{display:grid;place-items:center;background:linear-gradient(135deg,var(--ink-3),var(--ink-2))}
+.p-card.src-only .p-thumb .glyph{font-family:"Noto Serif SC",serif;font-size:3.4rem;font-weight:600;color:rgba(201,169,97,.38);transition:.3s}
+.p-card.src-only:hover .p-thumb .glyph{color:var(--gold)}
+.light .p-card .src-btn{color:#8a6d2f;border-color:rgba(138,109,47,.5)}
+.light .p-card .src-btn:hover{color:#fff}
+
+/* ============ RESEARCH ============ */
+.research-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.r-card{background:var(--ink-2);border:1px solid var(--line);border-radius:20px;padding:28px;transition:.4s;display:flex;flex-direction:column}
+.r-card:hover{border-color:rgba(201,169,97,.45);transform:translateY(-6px)}
+.r-icon{width:48px;height:48px;border-radius:14px;background:linear-gradient(135deg,var(--gold),#a5843d);color:var(--ink);display:grid;place-items:center;font-size:1.4rem;font-weight:700;margin-bottom:20px;font-family:"Inter"}
+.r-tag{font-size:.72rem;color:var(--teal);letter-spacing:1.5px;text-transform:uppercase;font-weight:600;margin-bottom:8px}
+.r-title{font-family:"Noto Serif SC",serif;font-size:1.15rem;font-weight:600;line-height:1.5;margin-bottom:14px}
+.r-desc{font-size:.86rem;color:var(--muted);line-height:1.8;flex:1}
+.r-meta{font-size:.78rem;color:var(--gold-2);margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}
+.r-proof{margin-top:16px;border-radius:12px;overflow:hidden;cursor:pointer;border:1px solid var(--line);position:relative}
+.r-proof img{width:100%;height:150px;object-fit:cover;object-position:top center;transition:transform .5s}
+.r-proof:hover img{transform:scale(1.05)}
+.r-proof::after{content:"点击查看佐证 ↗";position:absolute;bottom:0;left:0;right:0;background:linear-gradient(transparent,rgba(13,27,42,.9));color:var(--gold-2);font-size:.75rem;padding:24px 12px 10px;text-align:center}
+
+/* ============ CONTACT ============ */
+.contact{text-align:center;background:radial-gradient(700px 400px at 50% 0%,rgba(201,169,97,.12),transparent 70%),var(--ink)}
+.contact .sec-head{margin-left:auto;margin-right:auto}
+.contact-title{font-family:"Noto Serif SC",serif;font-size:clamp(2rem,5vw,3.4rem);font-weight:600;margin-bottom:18px}
+.contact-title .light{color:var(--gold)}
+.contact-sub{color:var(--muted);max-width:560px;margin:0 auto 40px;line-height:1.9}
+.contact-links{display:flex;justify-content:center;gap:16px;flex-wrap:wrap;margin-bottom:50px}
+.clink{display:flex;align-items:center;gap:12px;background:var(--ink-2);border:1px solid var(--line);border-radius:14px;padding:15px 22px;font-size:.9rem;transition:.3s}
+.clink:hover{border-color:var(--gold);transform:translateY(-3px)}
+.clink .ic{width:34px;height:34px;border-radius:10px;background:rgba(201,169,97,.12);color:var(--gold);display:grid;place-items:center;font-size:1rem}
+.clink .tx{text-align:left}
+.clink .tx small{display:block;color:var(--muted);font-size:.7rem}
+footer{border-top:1px solid var(--line);padding-top:30px;color:var(--muted);font-size:.82rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+footer .b{color:var(--gold-2);font-family:"Noto Serif SC",serif}
+
+/* ============ LIGHTBOX ============ */
+.lightbox{position:fixed;inset:0;z-index:200;background:rgba(6,12,20,.96);backdrop-filter:blur(12px);display:none;align-items:center;justify-content:center;padding:40px}
+.lightbox.open{display:flex;animation:fade .3s}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.lb-inner{max-width:1100px;width:100%;display:flex;flex-direction:column;align-items:center;gap:18px}
+.lb-img{max-width:100%;max-height:74vh;object-fit:contain;border-radius:8px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.lb-cap{text-align:center;color:#e8eef5;font-family:"Noto Serif SC",serif;font-size:1.05rem}
+.lb-cap small{display:block;color:var(--muted);font-family:"Inter",sans-serif;font-size:.8rem;margin-top:6px}
+.lb-close{position:absolute;top:24px;right:30px;background:none;border:1px solid var(--line);color:var(--white);width:44px;height:44px;border-radius:50%;font-size:1.5rem;cursor:pointer;transition:.3s}
+.lb-close:hover{background:var(--gold);color:var(--ink);border-color:var(--gold)}
+.lb-nav{position:absolute;top:50%;transform:translateY(-50%);background:rgba(255,255,255,.06);border:1px solid var(--line);color:var(--white);width:50px;height:50px;border-radius:50%;font-size:1.4rem;cursor:pointer;transition:.3s}
+.lb-nav:hover{background:var(--gold);color:var(--ink)}
+.lb-prev{left:24px}.lb-next{right:24px}
+.lb-count{position:absolute;top:30px;left:30px;color:var(--gold);font-size:.9rem;letter-spacing:2px}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .8s,transform .8s}
+.reveal.show{opacity:1;transform:none}
+
+/* back to top */
+.totop{position:fixed;bottom:28px;right:28px;width:46px;height:46px;border-radius:50%;background:var(--gold);color:var(--ink);border:none;font-size:1.2rem;cursor:pointer;opacity:0;pointer-events:none;transition:.4s;z-index:90;box-shadow:0 8px 24px rgba(201,169,97,.4)}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{background:var(--gold-2)}
+
+/* responsive */
+@media(max-width:980px){
+  .hero-inner{grid-template-columns:1fr;text-align:center;gap:50px}
+  .eyebrow{justify-content:center}
+  .hero .intro,.hero-actions,.stats{margin-left:auto;margin-right:auto;justify-content:center}
+  .portrait-ring{width:min(320px,70vw)}
+  .float-badge.b1{right:0}.float-badge.b2{left:0}
+  .resume-grid{grid-template-columns:1fr;gap:40px}
+  .portfolio-grid,.award-grid,.research-grid{grid-template-columns:repeat(2,1fr)}
+  .nav-links{display:none;position:absolute;top:100%;left:0;right:0;background:rgba(13,27,42,.97);flex-direction:column;padding:24px;gap:20px;backdrop-filter:blur(18px)}
+  .nav-links.mobile-open{display:flex}
+  .menu-btn{display:block}
+}
+@media(max-width:640px){
+  .portfolio-grid,.award-grid,.research-grid{grid-template-columns:1fr}
+  .stats{gap:24px;flex-wrap:wrap;justify-content:center}
+  .stat .num{font-size:2rem}
+  .hero h1{font-size:3rem}
+  .lb-nav{width:40px;height:40px;font-size:1.1rem}
+  .lb-prev{left:8px}.lb-next{right:8px}
+}
+/* ============ COURSES / PPT & PRACTICAL SKILLS ============ */
+.course-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
+.course-card{background:var(--ink-2);border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:.3s}
+.course-card:hover{transform:translateY(-6px);border-color:rgba(201,169,97,.5);box-shadow:var(--shadow)}
+.course-cover{aspect-ratio:16/9;height:auto;display:grid;place-items:center;background:linear-gradient(135deg,var(--ink-3),var(--ink-2));position:relative;overflow:hidden}
+.course-cover .glyph{font-family:"Noto Serif SC",serif;font-size:2.9rem;font-weight:600;color:rgba(201,169,97,.42);letter-spacing:2px}
+.course-cover .code{position:absolute;top:14px;left:16px;font-size:.72rem;color:var(--gold-2);letter-spacing:1px}
+.course-card video{width:100%;height:100%;object-fit:cover}
+.course-body{padding:20px 22px 22px}
+.course-cat{font-size:.72rem;color:var(--gold);letter-spacing:.5px}
+.course-title{font-family:"Noto Serif SC",serif;font-size:1.1rem;font-weight:600;margin:8px 0 8px;line-height:1.45}
+.course-desc{font-size:.84rem;color:#cfd8e3;line-height:1.7}
+.course-meta{font-size:.74rem;color:var(--muted);margin-top:10px}
+.course-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+@media(max-width:640px){.course-grid{grid-template-columns:1fr}}
+.course-cover img{width:100%;height:100%;object-fit:cover;object-position:top center;transition:transform .5s}
+.course-card:hover .course-cover img{transform:scale(1.04)}
+.course-cover.slide-card{cursor:pointer}
+.course-cover.slide-card:hover{transform:none}
+.slide-strip{max-width:var(--maxw);margin:64px auto 0;padding:0 24px;position:relative;z-index:2}
+.slide-strip-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:16px;flex-wrap:wrap}
+.slide-strip-head h3{font-family:"Noto Serif SC",serif;font-size:1.12rem;font-weight:600;color:var(--white);letter-spacing:1px}
+.slide-strip-head p{font-size:.76rem;color:var(--muted)}
+.slide-row{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.slide-card{background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:.3s}
+.slide-card:hover{transform:translateY(-4px);border-color:var(--gold);box-shadow:var(--shadow)}
+.slide-card img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.slide-card .sc-body{padding:10px 12px 12px}
+.slide-card .sc-tag{font-size:.68rem;color:var(--gold-2);letter-spacing:.5px}
+.slide-card .sc-title{font-size:.78rem;color:#e3eaf2;line-height:1.45;margin-top:4px}
+.slide-card .sc-hint{font-size:.68rem;color:var(--muted);margin-top:6px}
+.selfintro-thumb{display:flex;gap:14px;align-items:center;margin-bottom:12px}
+.selfintro-thumb img{width:180px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;border:1px solid var(--line);cursor:pointer;flex-shrink:0}
+@media(max-width:900px){.slide-row{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.slide-row{grid-template-columns:1fr}.slide-strip{margin-top:40px}}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="nav">
+  <a href="#top" class="brand"><span class="mono">欣</span><span>赖欣瑶 · Portfolio</span></a>
+  <div class="nav-links" id="navLinks">
+    <a href="#about">关于 / 简历</a>
+    <a href="#portfolio">作品集</a>
+    <a href="#courses">课程展示</a>
+    <a href="#awards">获奖经历</a>
+    <a href="#research">科研项目</a>
+    <a href="#contact" class="nav-cta">联系我</a>
+  </div>
+  <button class="menu-btn" id="menuBtn">☰</button>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="top">
+  <div class="hero-inner">
+    <div>
+      <span class="eyebrow">2027 届 · 个人求职作品集</span>
+      <h1>赖欣瑶<span class="en">Lai Xinyao</span></h1>
+      <div class="role">听力与言语康复 <span class="sep">/</span> 生物医学工程</div>
+      <p class="intro">
+        四川大学华西临床医学院<b>听力与言语康复</b>本科，现<b>新加坡国立大学</b>生物医学工程硕士在读。
+        兼具<b>临床专业背景</b>与<b>跨学科科研能力</b>，深耕听力健康、科研创新与行政组织，
+        期待以专业与热忱开启下一段旅程。
+      </p>
+      <div class="hero-actions">
+        <a href="#portfolio" class="btn btn-primary">浏览作品集 <span>→</span></a>
+        <a href="assets/resume_cn.pdf" target="_blank" class="btn btn-ghost">查看简历 <span>↗</span></a>
+      </div>
+      <div class="stats">
+        <div class="stat"><div class="num" data-num="2">0</div><div class="lbl">高等教育背景</div></div>
+        <div class="stat"><div class="num" data-num="7">0</div><div class="lbl">作品集项目</div></div>
+        <div class="stat"><div class="num" data-num="8">0</div><div class="lbl">荣誉与佐证</div></div>
+        <div class="stat"><div class="num" data-num="3">0</div><div class="lbl">科研项目经历</div></div>
+      </div>
+    </div>
+    <div class="portrait-wrap">
+      <div class="portrait-ring">
+        <img src="assets/portrait.jpg" alt="赖欣瑶证件照" class="portrait">
+      </div>
+      <div class="float-badge b1"><span class="dot"></span>NUS 硕士在读</div>
+      <div class="float-badge b2">✦ 听力与言语康复</div>
+    </div>
+  </div>
+  <div class="slide-strip">
+    <div class="slide-strip-head reveal">
+      <h3>PPT 首页一览 <span style="color:var(--gold);font-size:.8rem;font-weight:400">· 课程展示与自我介绍</span></h3>
+      <p>点击任一页面可放大预览完整首页，下方「课程展示」区可查看课件与实操视频</p>
+    </div>
+    <div class="slide-row">
+      <div class="slide-card reveal" data-img="assets/slides/bn5214_s1.webp" data-title="BN5214 · Local Phototherapy Under Dose and Thermal Constraints" data-sub="课程课件首页 · 25 页 / 26 页两版">
+        <img src="assets/slides/bn5214_s1.webp" alt="BN5214 课件首页" loading="lazy">
+        <div class="sc-body"><div class="sc-tag">BN5214</div><div class="sc-title">Local Phototherapy Under Dose and Thermal Constraints</div><div class="sc-hint">点击放大首页 ↗</div></div>
+      </div>
+      <div class="slide-card reveal" data-img="assets/slides/bn5208_s1.webp" data-title="BN5208 · Regulatory Strategy for a Two-Way All-Silicone Foley Catheter" data-sub="课程课件首页 · 11 页">
+        <img src="assets/slides/bn5208_s1.webp" alt="BN5208 课件首页" loading="lazy">
+        <div class="sc-body"><div class="sc-tag">BN5208</div><div class="sc-title">Regulatory Strategy for a Two-Way All-Silicone Foley Catheter</div><div class="sc-hint">点击放大首页 ↗</div></div>
+      </div>
+      <div class="slide-card reveal" data-img="assets/slides/bn5305_s1.webp" data-title="BN5305 · A Carotenoid Reporter with Raman and AI Ranking" data-sub="课程课件首页 · 18 页 · 本人负责 Section E">
+        <img src="assets/slides/bn5305_s1.webp" alt="BN5305 课件首页" loading="lazy">
+        <div class="sc-body"><div class="sc-tag">BN5305</div><div class="sc-title">A Carotenoid Reporter with Raman and AI Ranking</div><div class="sc-hint">点击放大首页 ↗</div></div>
+      </div>
+      <div class="slide-card reveal" data-img="assets/slides/selfintro_s1.webp" data-title="求职自我介绍 PPT · 赖欣瑶" data-sub="个人介绍首页 · 6 页">
+        <img src="assets/slides/selfintro_s1.webp" alt="求职自我介绍 PPT 首页" loading="lazy">
+        <div class="sc-body"><div class="sc-tag">求职自我介绍</div><div class="sc-title">个人介绍 · Personal Introduction</div><div class="sc-hint">点击放大首页 ↗</div></div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-hint"><div class="mouse"></div><span>SCROLL</span></div>
+</header>
+
+<!-- ABOUT / RESUME -->
+<section id="about" class="light">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="sec-tag">01 — About & Résumé</span>
+      <h2 class="sec-title">关于我 <span class="light">· 简历</span></h2>
+      <p class="sec-sub">从华西临床医学院到新加坡国立大学，专业训练与实践经历共同塑造了我的跨学科视角与执行力。</p>
+      <div class="sec-line"></div>
+    </div>
+    <div class="resume-grid">
+      <div class="reveal">
+        <div class="timeline">
+          <div class="tl-item">
+            <div class="tl-date">2026.08 — 2027.05</div>
+            <div class="tl-title">生物医学工程 · 硕士</div>
+            <div class="tl-org">新加坡国立大学 National University of Singapore</div>
+            <div class="tl-desc">全英文授课，修读<b>生物医学质量与法规体系、转化神经科学、生物医学工程系统</b>；亲历国际学生注册、选课与签证办理流程；协助 NUS 中国招生办开展招生宣传与活动总结。</div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-date">2022.09 — 2026.06</div>
+            <div class="tl-title">医学技术（听力与言语康复）· 本科</div>
+            <div class="tl-org">四川大学华西临床医学院 · GPA 3.18/4.00</div>
+            <div class="tl-desc">主修<b>诊断听力学、儿童听力学、听觉装置、耳鸣眩晕康复</b>；辅修法学（知识产权法、经济法、行政法），GPA 3.28/4.00；赴香港中文大学耳鼻咽喉—头颈外科学系交流。</div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-date">2024.07 — 2025.07</div>
+            <div class="tl-title">听力协会 · 副会长</div>
+            <div class="tl-org">四川大学华西临床医学院</div>
+            <div class="tl-desc">统筹协会招新、科普与交流活动，对接院系与学工办完成场地、通知与分工；组织<b>「爱耳日」公益义诊、听力健康科普、学术分享会</b>等活动。</div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-date">2026.07</div>
+            <div class="tl-title">就业促进与职业能力建设股 · 实习生</div>
+            <div class="tl-org">江阴市人力资源和社会保障局</div>
+            <div class="tl-desc">负责文书及日常行政辅助、文件资料收集分类归档、信息录入与台账整理、公文排版校对；做到<b>文件有登记、流转有节点、存档可追溯</b>。</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="skill-box reveal">
+          <h3>核心技能</h3>
+          <div class="skill-tags">
+            <span class="hl">双语沟通</span><span>公文写作</span><span>活动策划</span>
+            <span>行政组织</span><span>科研数据统计</span><span>文献检索</span>
+            <span>SPSS</span><span>Python</span><span>EndNote</span><span>Office</span>
+          </div>
+          <div class="info-row"><span class="k">英语</span><span class="v">IELTS 6.0 · CET-4 503 / CET-6 428</span></div>
+          <div class="info-row"><span class="k">政治面貌</span><span class="v">共青团员</span></div>
+          <div class="info-row"><span class="k">所在地</span><span class="v">新加坡 · 可回国全职</span></div>
+          <div class="info-row"><span class="k">可用时间</span><span class="v">2027.05 起全职</span></div>
+        </div>
+        <div class="download-card reveal">
+          <p>我的简历 · 点击直接查看或下载（两份简历内均附本作品集网站链接）。</p>
+          <div class="dl-btns">
+            <a href="assets/resume_cn.pdf" target="_blank" class="dl-btn">我的中文简历 ↗</a>
+            <a href="assets/resume_en.pdf" target="_blank" class="dl-btn">My English CV ↗</a>
+          </div>
+        </div>
+        <div class="download-card reveal">
+          <div class="selfintro-thumb" data-img="assets/slides/selfintro_s1.webp" data-title="求职自我介绍 PPT · 赖欣瑶（首页）" data-sub="6 页 · 点击放大预览">
+            <img src="assets/slides/selfintro_s1.webp" alt="求职自我介绍 PPT 首页" loading="lazy">
+            <p>求职自我介绍 PPT · 6 页，涵盖临床技能与设备操作、科研经历与成果、岗位匹配与职业规划。</p>
+          </div>
+          <div class="dl-btns">
+            <a href="assets/courses/Lai_Xinyao_Personal_Introduction.pptx" download class="dl-btn">自我介绍 PPT (8.7 MB) ↗</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section id="portfolio">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="sec-tag">02 — Portfolio</span>
+      <h2 class="sec-title">我的 <span class="light">作品集</span></h2>
+      <p class="sec-sub">运营的公众号栏目、参与的活动报道与个人身份佐证 —— 每一项均附原文链接，点击「阅读原文」直达真实网页，可查看我参与时制作的海报、现场照片与身份介绍。</p>
+      <div class="sec-line"></div>
+    </div>
+    <div class="filters reveal" id="pfFilters">
+      <button class="filter-btn active" data-filter="all">全部</button>
+      <button class="filter-btn" data-filter="op">公众号运营</button>
+      <button class="filter-btn" data-filter="acad">院系与项目</button>
+      <button class="filter-btn" data-filter="gov">政务实践</button>
+      <button class="filter-btn" data-filter="student">学生工作</button>
+    </div>
+    <div class="portfolio-grid" id="pfGrid">
+      <!-- 公众号运营 -->
+      <div class="p-card reveal" data-cat="op" data-img="assets/portfolio/portfolio_1.webp" data-title="大川视界 · 公众号运营" data-sub="四川大学学生发展辅导中心">
+        <div class="p-thumb"><img src="assets/portfolio/portfolio_1.webp" alt="大川视界公众号" loading="lazy"></div>
+        <div class="p-body"><span class="p-cat">公众号运营</span><div class="p-title">大川视界 · 栏目内容与活动运营</div><div class="p-desc">运营「大川视界」学生成长协会栏目，涵盖综合素质提升工坊、英语口语俱乐部、海外访学经验分享等系列报道。</div><div class="p-meta">四川大学学工部 · 官网栏目</div><a class="src-btn" href="https://xgb.scu.edu.cn/fzfd/dcsj.htm" target="_blank" rel="noopener">阅读原文 <span class="arw">↗</span></a></div>
+      </div>
+      <div class="p-card reveal" data-cat="op" data-img="assets/portfolio/portfolio_2.webp" data-title="全球胜任力提升工坊 · 英语口语俱乐部" data-sub="现场活动照片">
+        <div class="p-thumb"><img src="assets/portfolio/portfolio_2.webp" alt="英语口语俱乐部现场" loading="lazy"></div>
+        <div class="p-body"><span class="p-cat">公众号运营</span><div class="p-title">英语口语俱乐部 · 现场组织</div><div class="p-desc">参与第 3 次全球胜任力提升工坊「英语口语俱乐部」活动组织，营造全英文交流场景；活动由大川视界承办。</div><div class="p-meta">2026.04 · 江安匹兹堡学院</div><a class="src-btn" href="https://xgb.scu.edu.cn/info/1002/5593.htm" target="_blank" rel="noopener">阅读原文（官网） <span class="arw">↗</span></a><a class="src-btn" href="https://mp.weixin.qq.com/s?__biz=Mzg5Mjk3MTIzOQ==&mid=2247514263&idx=2&sn=ee3b5a2573e57379f058b04a3102c2f0" target="_blank" rel="noopener">阅读原文（公众号） <span class="arw">↗</span></a></div>
+      </div>
+      <div class="p-card reveal" data-cat="op" data-img="assets/portfolio/portfolio_3.webp" data-title="「讲出你的家乡故事」公众号推文" data-sub="活动报道正文">
+        <div class="p-thumb"><img src="assets/portfolio/portfolio_3.webp" alt="英语口语俱乐部推文" loading="lazy"></div>
+        <div class="p-body"><span class="p-cat">公众号运营</span><div class="p-title">「讲出你的家乡故事」活动报道</div><div class="p-desc">撰写并发布公众号推文，记录以「讲出你的家乡故事」为主题的英语口语俱乐部活动。</div><div class="p-meta">大川视界 / 匹院信息 · 2026.04</div><a class="src-btn" href="https://mp.weixin.qq.com/s?__biz=Mzg5MzA0Nzk5Nw==&mid=2247507400&idx=1&sn=24051809eb526db54e4793d7b0eebc82" target="_blank" rel="noopener">阅读原文 <span class="arw">↗</span></a></div>
+      </div>
+      <!-- 院系与项目（身份佐证） -->
+      <div class="p-card reveal" data-cat="acad" data-img="assets/portfolio/ucp_roster.webp" data-title="HXENT-UCP 项目 · 学生风采与简介" data-sub="华西医院耳鼻咽喉头颈外科">
+        <div class="p-thumb"><img src="assets/portfolio/ucp_lai_xinyao.webp" alt="官网学生风采中的赖欣瑶" loading="lazy"></div>
+        <div class="p-body"><span class="p-cat">院系与项目 · 身份佐证</span><div class="p-title">HXENT-UCP 项目成员 · 风采与简介</div><div class="p-desc">入选华西医院耳鼻咽喉头颈外科本科生综合素质培养项目（UCP，22 名本科生之一），官网「学生风采」名录收录本人（2022 级听力与言语康复学）及大创课题《基于国内外自然人群队列探究不同种族人群听力障碍相关风险因素》；项目由 9 位本科生导师联合发起，覆盖科研思维、临床技能、国际视野与英文能力培养。</div><div class="p-meta">ent.wchscu.cn · 2024.10.21</div><a class="src-btn" href="https://ent.wchscu.cn/contents/1954/1035.html" target="_blank" rel="noopener">学生风采 <span class="arw">↗</span></a><a class="src-btn" href="https://ent.wchscu.cn/contents/1859/1033.html" target="_blank" rel="noopener">项目简介 <span class="arw">↗</span></a></div>
+      </div>
+      <div class="p-card reveal" data-cat="acad" data-img="assets/awards/cuhk.webp" data-title="香港中文大学 · 境外交流" data-sub="耳鼻咽喉—头颈外科学系">
+        <div class="p-thumb"><img src="assets/awards/cuhk.webp" alt="香港中文大学课程证明" loading="lazy"></div>
+        <div class="p-body"><span class="p-cat">院系与项目 · 境外交流</span><div class="p-title">香港中文大学 · 短期交流</div><div class="p-desc">2024.07 赴香港中文大学耳鼻咽喉—头颈外科学系交流，修读「人类沟通障碍精要」研讨会，获课程修业证明。</div><div class="p-meta">CUHK · 2024.07.15–24</div><a class="src-btn" href="https://www.ent.cuhk.edu.hk/" target="_blank" rel="noopener">院系官网 <span class="arw">↗</span></a></div>
+      </div>
+      <!-- 政务实践：江阴行合并为一条 -->
+      <div class="p-card reveal" data-cat="gov" data-img="assets/portfolio/portfolio_5.webp" data-title="NUS 硕博人才江阴行 · 锡望您来·澄就未来" data-sub="江阴市委组织部 · 人社局">
+        <div class="p-thumb"><img src="assets/portfolio/portfolio_5.webp" alt="江阴行活动" loading="lazy"></div>
+        <div class="p-body"><span class="p-cat">政务实践</span><div class="p-title">「锡望您来·澄就未来」NUS 硕博人才江阴行</div><div class="p-desc">作为 NUS 生物医学工程硕士受邀参加，作为学生代表分享活动感悟；同期参与江阴名校优生政务见习，在人社局就业促进与职业能力建设股实习。官方报道收录本人发言照片。</div><div class="p-meta">江阴党建 · 2026.12.09</div><a class="src-btn" href="https://mp.weixin.qq.com/s?__biz=MzI5MzA1MjIzNg==&mid=2653047324&idx=1&sn=6888ceb29928d41ccadca27cdcea1aaa" target="_blank" rel="noopener">阅读原文（江阴党建公众号） <span class="arw">↗</span></a></div>
+      </div>
+      <!-- 学生工作 -->
+      <div class="p-card reveal" data-cat="student" data-img="assets/awards/hearing_assoc.webp" data-title="听力学协会 · 副会长任职（官网名录）" data-sub="四川大学华西医院耳鼻咽喉头颈外科">
+        <div class="p-thumb"><img src="assets/awards/hearing_assoc.webp" alt="听力协会副会长任职证明" loading="lazy"></div>
+        <div class="p-body"><span class="p-cat">学生工作 · 官网佐证</span><div class="p-title">听力学协会 · 副会长任职</div><div class="p-desc">四川大学华西医院耳鼻咽喉头颈外科官网「听力学协会」页面列明现任副会长为赖欣瑶、易诗红；任职期间统筹协会招新、爱耳日公益义诊、听力健康科普与学术分享等活动。</div><div class="p-meta">ent.wchscu.cn · 2024.10.21</div><a class="src-btn" href="https://ent.wchscu.cn/contents/2114/1742.html" target="_blank" rel="noopener">查看官网任职名录 <span class="arw">↗</span></a></div>
+      </div>
+      <div class="p-card reveal" data-cat="student" data-img="assets/portfolio/portfolio_4.webp" data-title="主题团日活动 · 班级团支书" data-sub="跨专业联合主题团日">
+        <div class="p-thumb"><img src="assets/portfolio/portfolio_4.webp" alt="主题团日活动" loading="lazy"></div>
+        <div class="p-body"><span class="p-cat">学生工作</span><div class="p-title">「挺膺担当，融合探索」主题团日 · 统筹组织</div><div class="p-desc">作为听力与言语康复 201 班团支书，联合眼视光学、电子信息工程专业开展跨专业主题团日，负责节目组织与现场协调；活动获电子信息学院官网报道。</div><div class="p-meta">电子信息学院官网 · 2023.12.10</div><a class="src-btn" href="https://eie.scu.edu.cn/info/1056/12268.htm" target="_blank" rel="noopener">阅读原文（官网） <span class="arw">↗</span></a><a class="src-btn" href="https://mp.weixin.qq.com/s?__biz=MzIyMDY1Mjk2NQ==&mid=2247515782&idx=2&sn=4aedd1f5929494c58ef1f03358ec072e" target="_blank" rel="noopener">阅读原文（公众号） <span class="arw">↗</span></a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COURSES -->
+<section id="courses">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="sec-tag">02B — Courses & Practical Skills</span>
+      <h2 class="sec-title">课程展示 <span class="light">· PPT 与学习技能</span></h2>
+      <p class="sec-sub">新加坡国立大学课程小组展示与专业实操记录 —— 覆盖英文课程汇报、医疗器械法规策略、科研方案呈现与耳样制作。</p>
+      <div class="sec-line"></div>
+    </div>
+    <div class="course-grid">
+      <div class="course-card reveal">
+        <div class="course-cover slide-card" data-img="assets/slides/bn5214_s1.webp" data-title="BN5214 · Local Phototherapy Under Dose and Thermal Constraints" data-sub="课程课件首页"><img src="assets/slides/bn5214_s1.webp" alt="BN5214 课件首页" loading="lazy"></div>
+        <div class="course-body">
+          <div class="course-cat">BN5214</div>
+          <div class="course-title">Local Phototherapy Under Dose and Thermal Constraints</div>
+          <div class="course-desc">主题聚焦近红外（NIR）局限与剂量、热约束下的局部光疗方案；参与课程呈现。</div>
+          <div class="course-meta">25 页 / 26 页两版 · 英文课件</div>
+          <div class="course-actions"><a class="src-btn" href="assets/courses/BN5214_Group6_Local_Phototherapy_v1.pptx" download>版本一 (25页) ↗</a><a class="src-btn" href="assets/courses/BN5214_Group6_Local_Phototherapy_v2.pptx" download>版本二 (26页) ↗</a></div>
+        </div>
+      </div>
+      <div class="course-card reveal">
+        <div class="course-cover slide-card" data-img="assets/slides/bn5208_s1.webp" data-title="BN5208 · Regulatory Strategy for a Two-Way All-Silicone Foley Catheter" data-sub="课程课件首页"><img src="assets/slides/bn5208_s1.webp" alt="BN5208 课件首页" loading="lazy"></div>
+        <div class="course-body">
+          <div class="course-cat">BN5208</div>
+          <div class="course-title">Regulatory Strategy for a Two-Way All-Silicone Foley Catheter in the United States and Singapore</div>
+          <div class="course-desc">担任讲者之一，围绕美国与新加坡双市场医疗器械注册策略完成课程汇报。</div>
+          <div class="course-meta">11 页 · 英文课件</div>
+          <div class="course-actions"><a class="src-btn" href="assets/courses/BN5208_Foley_Catheter_Regulatory_Strategy.pptx" download>下载课件 ↗</a></div>
+        </div>
+      </div>
+      <div class="course-card reveal">
+        <div class="course-cover slide-card" data-img="assets/slides/bn5305_s1.webp" data-title="BN5305 · A Carotenoid Reporter with Raman and AI Ranking" data-sub="课程课件首页 · 本人负责 Section E"><img src="assets/slides/bn5305_s1.webp" alt="BN5305 课件首页" loading="lazy"></div>
+        <div class="course-body">
+          <div class="course-cat">BN5305</div>
+          <div class="course-title">A Carotenoid Reporter with Raman and AI Ranking for High-Throughput Screening of Correct Gene Integrants</div>
+          <div class="course-desc">围绕类胡萝卜素报告基因、拉曼检测与 AI 排序的高通量筛选方案参与课程呈现。</div>
+          <div class="course-meta">18 页 · 英文课件</div>
+          <div class="course-actions"><a class="src-btn" href="assets/courses/BN5305_Group11_Carotenoid_Raman_AI.pptx" download>下载课件 ↗</a></div>
+        </div>
+      </div>
+      <div class="course-card reveal">
+        <div class="course-cover"><video controls preload="none" poster="assets/video/ear_impression_poster.jpg" src="assets/video/ear_impression_making.mp4"></video></div>
+        <div class="course-body">
+          <div class="course-cat">专业实操 · 视频</div>
+          <div class="course-title">耳样制作 · 实操记录</div>
+          <div class="course-desc">听力与言语康复专业实践：耳样（耳印模）制作过程记录。</div>
+          <div class="course-meta">MP4 · 点击画面播放</div>
+          <div class="course-actions"><a class="src-btn" href="assets/video/ear_impression_making.mp4" download>下载视频 ↗</a></div>
+        </div>
+      </div>
+      <div class="course-card reveal">
+        <div class="course-cover"><video controls preload="none" poster="assets/video/ppt_presentation_poster.jpg" src="assets/video/ppt_presentation.mp4"></video></div>
+        <div class="course-body">
+          <div class="course-cat">课堂汇报 · 视频</div>
+          <div class="course-title">PPT 讲解 · 课堂展示视频</div>
+          <div class="course-desc">课堂 PPT 汇报实录，呈现课件讲解与现场表达。</div>
+          <div class="course-meta">MP4 · 点击画面播放</div>
+          <div class="course-actions"><a class="src-btn" href="assets/video/ppt_presentation.mp4" download>下载视频 ↗</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AWARDS -->
+<section id="awards" class="light">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="sec-tag">03 — Awards & Certificates</span>
+      <h2 class="sec-title">获奖 <span class="light">经历</span></h2>
+      <p class="sec-sub">荣誉、证书与参与证明 —— 每一项均附原始佐证材料，点击即可放大查看证书原件。</p>
+      <div class="sec-line"></div>
+    </div>
+    <div class="award-grid" id="awardGrid">
+      <div class="p-card reveal" data-img="assets/awards/scholarship2.webp" data-title="本科生单项二等奖学金" data-sub="四川大学 2023–2024 学年 · 2024.11">
+        <div class="p-thumb"><img src="assets/awards/scholarship2.webp" alt="二等奖学金证书" loading="lazy"></div>
+        <div class="p-body"><span class="p-cat">荣誉奖学金</span><div class="p-title">本科生单项二等奖学金</div><div class="p-desc">荣获四川大学本科生 2023–2024 学年单项二等奖学金。</div><div class="evidence-badge">✓ 证书原件佐证</div></div>
+      </div>
+      <div class="p-card reveal" data-img="assets/awards/youthleague.webp" data-title="优秀共青团员" data-sub="四川大学 · 2023 年度 · 2024.05">
+        <div class="p-thumb"><img src="assets/awards/youthleague.webp" alt="优秀团员证书" loading="lazy"></div>
+        <div class="p-body"><span class="p-cat">荣誉称号</span><div class="p-title">四川大学「优秀共青团员」</div><div class="p-desc">获评 2023 年度四川大学「优秀共青团员」称号。</div><div class="evidence-badge">✓ 证书原件佐证</div></div>
+      </div>
+      <div class="p-card reveal" data-img="assets/awards/clinical_award.webp" data-title="基础临床赛道二等奖" data-sub="第十届全国大学生基础医学创新研究论坛 · 2024.05">
+        <div class="p-thumb"><img src="assets/awards/clinical_award.webp" alt="基础临床赛道二等奖" loading="lazy"></div>
+        <div class="p-body"><span class="p-cat">学术竞赛</span><div class="p-title">基础临床赛道 · 二等奖</div><div class="p-desc">第十届全国大学生基础医学创新研究暨实验设计论坛校赛，作品「大麻二酚纳米制剂在慢性疼痛合并认知障碍中的作用」获二等奖。</div><div class="evidence-badge">✓ 获奖证书佐证</div></div>
+      </div>
+      <div class="p-card reveal" data-img="assets/awards/training.webp" data-title="儿童听力筛查诊断技术培训班" data-sub="中华预防医学会儿童保健分会 · 2025.04">
+        <div class="p-thumb"><img src="assets/awards/training.webp" alt="听力培训班合格证" loading="lazy"></div>
+        <div class="p-body"><span class="p-cat">专业培训</span><div class="p-title">儿童听力筛查诊断技术培训</div><div class="p-desc">参加中华预防医学会儿童保健分会儿童听力保健专科建设专家共识巡讲会暨培训班，考核合格。</div><div class="evidence-badge">✓ 合格证明佐证</div></div>
+      </div>
+      <div class="p-card reveal" data-img="assets/awards/mingmou.webp" data-title="明眸工程 · 主题歌创作" data-sub="四川省未成年人保护中心 · 2024.03">
+        <div class="p-thumb"><img src="assets/awards/mingmou.webp" alt="明眸工程证明" loading="lazy"></div>
+        <div class="p-body"><span class="p-cat">公益创作</span><div class="p-title">明眸主题歌《明眸在望》</div><div class="p-desc">在「四川省明眸工程」2024 未成年人眼睛和视力保护论坛创作的主题歌获一致好评。</div><div class="evidence-badge">✓ 参与证明佐证</div></div>
+      </div>
+      <div class="p-card reveal" data-img="assets/awards/cuhk.webp" data-title="香港中文大学课程证明" data-sub="Certificate of Attendance · 2024.07">
+        <div class="p-thumb"><img src="assets/awards/cuhk.webp" alt="港中文课程证明" loading="lazy"></div>
+        <div class="p-body"><span class="p-cat">境外交流</span><div class="p-title">CUHK 课程修业证明</div><div class="p-desc">修读「Seminars on Essentials of Human Communication Disorders 2024」，由香港中文大学耳鼻咽喉—头颈外科学系主办。</div><div class="evidence-badge">✓ 修业证明佐证</div></div>
+      </div>
+      <div class="p-card reveal" data-img="assets/awards/team_cert.webp" data-title="校级大学生创新训练计划 · 结题" data-sub="四川大学 · 2025.12">
+        <div class="p-thumb"><img src="assets/awards/team_cert.webp" alt="大创结题证书" loading="lazy"></div>
+        <div class="p-body"><span class="p-cat">科研项目</span><div class="p-title">校级大创项目 · 结题合格</div><div class="p-desc">项目「听觉对比度阈值测试的首发应用研究」通过结题验收，担任项目组成员。</div><div class="evidence-badge">✓ 结题证书佐证</div></div>
+      </div>
+      <div class="p-card reveal" data-img="assets/awards/hearing_assoc.webp" data-title="听力协会副会长任职" data-sub="四川大学华西临床医学院 · 2024–2025">
+        <div class="p-thumb"><img src="assets/awards/hearing_assoc.webp" alt="听力协会任职证明" loading="lazy"></div>
+        <div class="p-body"><span class="p-cat">学生任职</span><div class="p-title">听力协会 · 副会长</div><div class="p-desc">2024–2025 学年担任四川大学华西临床医学院听力协会副会长，负责协会活动统筹与组织。</div><div class="evidence-badge">✓ 任职证明佐证</div><a class="src-btn" href="https://ent.wchscu.cn/contents/2114/1742.html" target="_blank" rel="noopener">官网任职名录 <span class="arw">↗</span></a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESEARCH -->
+<section id="research">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="sec-tag">04 — Research & Projects</span>
+      <h2 class="sec-title">科研与 <span class="light">项目</span></h2>
+      <p class="sec-sub">从院级大创到发明专利，科研训练贯穿我的专业成长 —— 附项目材料与受理通知书佐证。</p>
+      <div class="sec-line"></div>
+    </div>
+    <div class="research-grid">
+      <div class="r-card reveal">
+        <div class="r-icon">NSFC</div>
+        <div class="r-tag">参与科研项目</div>
+        <div class="r-title">PF4 通过重塑外周免疫系统改变内耳巨噬细胞极化状态以延缓年龄相关性耳聋的研究</div>
+        <div class="r-desc">参与四川大学华西医院耳鼻咽喉头颈外科科研项目（起止 2025.01–2026.12），聚焦<b>听力异常与平衡障碍</b>领域，项目组共 8 人。</div>
+        <div class="r-meta">依托单位：四川大学华西医院 · 项目负责人：庞文都</div>
+        <div class="r-proof" data-img="assets/nsfc_project.jpg" data-title="国自然项目信息表" data-sub="四川大学华西医院 · 2025–2026"><img src="assets/nsfc_project.jpg" alt="国自然项目信息表" loading="lazy"></div>
+      </div>
+      <div class="r-card reveal">
+        <div class="r-icon">AI</div>
+        <div class="r-tag">院级大创 · 项目负责人</div>
+        <div class="r-title">基于老年性耳聋大数据的痴呆风险预测人工智能模型研究</div>
+        <div class="r-desc">担任项目负责人，带领 5 人团队开展<b>院级大学生创新创业训练计划</b>（华西临床医学院，创新类），探索老年性耳聋与痴呆风险的关联建模，研究周期 2023.11–2024.10。</div>
+        <div class="r-meta">指导教师：庞文都、何涛 · 华西临床医学院</div>
+        <div style="margin-top:16px"><a href="#" class="evidence-badge" style="text-decoration:none">✓ 申报计划书（可按需提供）</a></div>
+      </div>
+      <div class="r-card reveal">
+        <div class="r-icon">IP</div>
+        <div class="r-tag">发明专利 · 第二发明人</div>
+        <div class="r-title">基于多模态大模型的癌症患者 VTE 风险预测与防治系统</div>
+        <div class="r-desc">作为第二发明人参与发明专利，申请号 <b>202511105499.7</b>，2025.08.07 由国家知识产权局受理，权利要求 10 项。</div>
+        <div class="r-meta">申请人：四川大学 · 发明人：郑晨、赖欣瑶等</div>
+        <div class="r-proof" data-img="assets/awards/patent.webp" data-title="专利申请受理通知书" data-sub="国家知识产权局 · 2025.08.07"><img src="assets/awards/patent.webp" alt="专利受理通知书" loading="lazy"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <div class="container">
+    <div class="sec-head reveal" style="margin-bottom:30px">
+      <span class="sec-tag" style="display:block">05 — Get in Touch</span>
+    </div>
+    <div class="contact-title reveal">期待与您 <span class="light">相遇</span></div>
+    <p class="contact-sub reveal">感谢您浏览我的个人作品集。如果您希望进一步了解我的经历、科研与能力，欢迎随时联系我。</p>
+    <div class="contact-links reveal">
+      <a href="mailto:18781908310@163.com" class="clink"><span class="ic">✉</span><span class="tx"><small>电子邮箱</small>18781908310@163.com</span></a>
+      <a href="tel:18781908310" class="clink"><span class="ic">☎</span><span class="tx"><small>联系电话</small>18781908310</span></a>
+      <a href="assets/resume_cn.pdf" target="_blank" class="clink"><span class="ic">▤</span><span class="tx"><small>简历下载</small>中文 / English</span></a>
+    </div>
+    <footer class="reveal">
+      <span class="b">赖欣瑶 · Lai Xinyao</span>
+      <span>四川大学华西 × 新加坡国立大学 · 个人作品集 © 2026</span>
+    </footer>
+  </div>
+</section>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+  <div class="lb-count" id="lbCount"></div>
+  <button class="lb-close" id="lbClose">×</button>
+  <button class="lb-nav lb-prev" id="lbPrev">‹</button>
+  <button class="lb-nav lb-next" id="lbNext">›</button>
+  <div class="lb-inner">
+    <img class="lb-img" id="lbImg" src="" alt="">
+    <div class="lb-cap"><span id="lbTitle"></span><small id="lbSub"></small></div>
+  </div>
+</div>
+
+<button class="totop" id="toTop">↑</button>
+
+<script>
+// NAV
+const nav=document.getElementById('nav');
+const navLinks=document.getElementById('navLinks');
+const menuBtn=document.getElementById('menuBtn');
+menuBtn.addEventListener('click',()=>navLinks.classList.toggle('mobile-open'));
+navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>navLinks.classList.remove('mobile-open')));
+window.addEventListener('scroll',()=>{
+  nav.classList.toggle('scrolled',window.scrollY>40);
+  document.getElementById('toTop').classList.toggle('show',window.scrollY>500);
+});
+document.getElementById('toTop').addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+
+// REVEAL
+const revealObs=new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');revealObs.unobserve(e.target)}})
+},{threshold:.1,rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=(i%3)*80+'ms';revealObs.observe(el)});
+
+// STATS
+const statObs=new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      const el=e.target,target=+el.dataset.num;let cur=0;
+      const step=Math.max(1,Math.ceil(target/25));
+      const t=setInterval(()=>{cur+=step;if(cur>=target){cur=target;clearInterval(t)}el.textContent=cur},40);
+      statObs.unobserve(el);
+    }
+  })
+},{threshold:.5});
+document.querySelectorAll('.stat .num').forEach(el=>statObs.observe(el));
+
+// FILTER
+const filterBtns=document.querySelectorAll('.filter-btn');
+const pfCards=document.querySelectorAll('#pfGrid .p-card');
+filterBtns.forEach(b=>b.addEventListener('click',()=>{
+  filterBtns.forEach(x=>x.classList.remove('active'));b.classList.add('active');
+  const f=b.dataset.filter;
+  pfCards.forEach(c=>{c.style.display=(f==='all'||c.dataset.cat===f)?'':'none'});
+}));
+
+// LIGHTBOX
+const lb=document.getElementById('lightbox');
+const lbImg=document.getElementById('lbImg'),lbTitle=document.getElementById('lbTitle'),lbSub=document.getElementById('lbSub'),lbCount=document.getElementById('lbCount');
+let gallery=[],curIdx=0;
+function collectGallery(){
+  const items=[];
+  document.querySelectorAll('[data-img]').forEach(el=>{
+    if(el.classList.contains('p-card')||el.classList.contains('r-proof')||el.classList.contains('slide-card')||el.classList.contains('selfintro-thumb')){
+      items.push({img:el.dataset.img,title:el.dataset.title||'',sub:el.dataset.sub||''});
+    }
+  });
+  return items;
+}
+function openLb(el){
+  gallery=collectGallery();
+  curIdx=gallery.findIndex(g=>g.img===el.dataset.img);
+  if(curIdx<0)curIdx=0;
+  renderLb();lb.classList.add('open');document.body.style.overflow='hidden';
+}
+function renderLb(){
+  const g=gallery[curIdx];
+  lbImg.src=g.img;lbTitle.textContent=g.title;lbSub.textContent=g.sub;
+  lbCount.textContent=(curIdx+1)+' / '+gallery.length;
+}
+function closeLb(){lb.classList.remove('open');document.body.style.overflow=''}
+function navLb(d){curIdx=(curIdx+d+gallery.length)%gallery.length;renderLb()}
+document.querySelectorAll('#pfGrid .p-card,#awardGrid .p-card,.r-proof,.slide-card,.selfintro-thumb').forEach(el=>el.addEventListener('click',e=>{
+  if(e.target.closest('.src-btn'))return; // 阅读原文按钮不触发灯箱
+  if(el.classList.contains('src-only')){window.open(el.dataset.url,'_blank','noopener');return;}
+  openLb(el);
+}));
+document.getElementById('lbClose').addEventListener('click',closeLb);
+document.getElementById('lbPrev').addEventListener('click',e=>{e.stopPropagation();navLb(-1)});
+document.getElementById('lbNext').addEventListener('click',e=>{e.stopPropagation();navLb(1)});
+lb.addEventListener('click',e=>{if(e.target===lb)closeLb()});
+document.addEventListener('keydown',e=>{
+  if(!lb.classList.contains('open'))return;
+  if(e.key==='Escape')closeLb();
+  if(e.key==='ArrowLeft')navLb(-1);
+  if(e.key==='ArrowRight')navLb(1);
+});
+</script>
+</body>
+</html>
